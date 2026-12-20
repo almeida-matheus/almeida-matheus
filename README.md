@@ -35,8 +35,7 @@
 </p>
 
 <p align="left">
-  <strong>Programming:</strong> Python (Django, Flask, FastAPI),
-  JavaScript, Shell Script, PowerShell
+  <strong>Programming:</strong> Python, JavaScript, Shell Script, PowerShell
 </p>
 
 <p align="left">
@@ -54,20 +53,11 @@
 </p>
 
 <p align="left">
-  <strong>Security Tools:</strong>
-  <br/>
-  Cloud Security: Prisma Cloud, Orca
-  <br/>
-  Endpoint & Network: CrowdStrike, Zscaler, Netskope,
-  Cloudflare, Palo Alto Networks VM-Series
-  <br/>
-  Identity & Access: SailPoint, Okta, Microsoft Entra ID,
-  BeyondTrust, CyberArk, HashiCorp Vault
-  <br/>
-  SIEM & Data Security: Splunk, Elastic, IBM Guardium
-  <br/>
-  Application & Vulnerability Security: Abnormal, Tenable,
-  Veracode
+  <strong>Security Tools:</strong> Prisma Cloud, Orca, CrowdStrike,
+  Zscaler, Netskope, SailPoint, Okta, Microsoft Entra ID, Splunk,
+  Elastic, IBM Guardium, BeyondTrust, CyberArk, Cloudflare,
+  Palo Alto Networks VM-Series, Abnormal, Tenable, Veracode,
+  HashiCorp Vault
 </p>
 
 <br/>
